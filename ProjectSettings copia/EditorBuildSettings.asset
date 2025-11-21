@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Main Scene/Level 1.unity
+    guid: 50a8efaa75c2e44a99d4908c1b26f6c0
+  - enabled: 1
+    path: Assets/Scenes/Main Scene/Exit Game.unity
+    guid: faecf800a374541f6825890d008143b3
+  - enabled: 1
+    path: Assets/Scenes/Main Scene/LoosePanel.unity
+    guid: 217e1b587738e4b4f9f82958d37b5326
+  - enabled: 1
+    path: Assets/Scenes/Main Scene/MainMenu.unity
+    guid: 17c53d6272fec4b29a08a3d7ab45377d
+  - enabled: 1
+    path: Assets/Scenes/Main Scene/WinPanel.unity
+    guid: c7921170a3caf4e23b67bc27e319a024
+  - enabled: 1
+    path: Assets/Scenes/Main Scene/Options.unity
+    guid: 78b671e48a16c475a9ae5640f3b0e49c
+  m_configObjects: {}
